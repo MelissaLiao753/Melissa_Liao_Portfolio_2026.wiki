@@ -22,29 +22,29 @@ My target audience are employers (which includes hiring managers, recruiters, bu
     - Should exclude cursive or extremely thin fonts with letters close together such as Roboto condensed, Impact, or Raleway (thin). Instead using fonts like Arial, Verdana, Tahoma, etc.
 
 - A page that shows at least one project I have made
-    - 
-    -
-    -
+
+    -  Images of the process of making this website
+    - A small paragraph detailing how I made the website
 
 - An "About me" section
-   -
-   -
-   -
+   - Large heading, 30px
+   - Small paragraph talking about me. (20px, black)
+   - Link to email
 
 
 ## Implications
 
-### Aesthetics
->Aesthetics is about...
 
->I will address this by...
+### Aesthetics
+>Aesthetics is about making sure that the website has an overall style and theme that is well structured and the same throughout. 
+>I will address this by making using only 3 colors for the website design as well as make sure fonts are legible. I will also align items properly to achieve order.
 
 ### Functionality
->Functionality is about...
+>Functionality is about making sure buttons, link, etc all work when a person is navigating the website.
 
->I will address this by...
+>I will address this by double-checking that all my buttons and links work by testing my website myself. If it doesn't work I will either ask for help from peers or the teacher, or look online for a solution.
 
 ### Usability
->Usability is about...
+>Usability is about making sure the website is intuitive and easy to use. Making sure that people who view the website know how to look for projects or click on the navigation bar.
 
->I will address this by...
+>I will address this by making buttons change font color when hovered over them and make sure that there is a lot of contrast between the background and the text.
