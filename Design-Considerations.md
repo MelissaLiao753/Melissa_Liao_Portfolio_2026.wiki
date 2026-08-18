@@ -13,8 +13,8 @@ My target audience are employers (which includes hiring managers, recruiters, bu
     - Navigation bar that sticks to the top even if you scroll down the page.
     - A change of text color (darker) when you hover upon the button.
 - Accessible way to reach contacts
-    - Include contacts in the footer
-    - Include contacts in the navigation bar
+    - Functioning links which lead to appropriate websites and/or apps
+    - Include contacts below the about me section.
     - Include every potential way to reach the business (email, phone numbers, etc.)
 - Should be readable for those who have bad eyesight.
     - Large text/headings are more than 25px and have a contrast ratio of at least 3:1.
@@ -29,7 +29,7 @@ My target audience are employers (which includes hiring managers, recruiters, bu
 - An "About me" section
    - Large heading, 30px
    - Small paragraph talking about me. (20px, black)
-   - Link to email
+   - Link to email, and phone number
 
 
 ## Implications
